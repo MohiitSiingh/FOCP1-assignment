@@ -20,6 +20,6 @@ while(temp>0){
     else{
         printf("\nnot");
     }
-   
+    printf("\nnot");
 return 0;
 }
